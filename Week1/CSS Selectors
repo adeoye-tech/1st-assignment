@@ -1,0 +1,27 @@
+CSS Selectors:
+BASIC SELECTORS: 
+*: select everything
+div,p,h1:selects by tag name
+.class:selects by class name
+#id:selects by ID.
+COMBINATORS
+A B:select B inside A
+A > B:select B as direct child of A
+PSEUDO-CLASSES:
+:hover:when the mouse is over an element
+:focus:when an input is clicked or focused
+:active:while a button or link is being clicked
+:nth-child[n]:targets a specific item in a list
+:first-child/last-child:first or last item
+:not[selectors]-exclude certain elements
+PSEUDO-ELEMENTS
+::before/::after-insert decorative content
+::placeholder::-style input placeholder text          
+::selection::-style highlighted text
+
+
+Margin is the space outside the element:without margin, elements can look squeezed together.  
+Padding is the space inside the element:padding makes content easier to read.
+Display controls how an element behaves on the page :Block display,in-line display,flex
+Flex:is used in arranging items in rows,columns.
+

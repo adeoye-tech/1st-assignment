@@ -1,0 +1,60 @@
+.heading {
+    color: blue;
+}
+
+body {
+    background-color: #f4f6f8;
+    color: #333333;
+}
+
+.heading
+ {
+    color: #2563eb; text-align: center; font-size: 40px;
+}
+
+.intro {
+    text-align: center;font-size: 18px; line-height: 1.6;
+}
+
+nav {
+    background-color: #2563eb; text-align: center; padding: 15px;
+}
+nav a {
+    transition: 0.3s;
+}
+nav a{
+    color: white; margin: 20px; text-decoration: none;
+}
+nav a:hover
+ {color: rgba(255, 2, 2, 0.995)
+}
+section {
+    padding: 20px; margin: 20px; background-color: white; border-radius: 10px; box-shadow: 0px 2px 8px gray;
+}
+.section-heading {
+    color: #2563eb; margin-bottom: 15px; 
+}
+.page-body {
+    background-color: #f4f4f4; font-family: Arial, sans-serif; margin:0;
+}
+.page-header {
+    background-color: #2c3e50; color:white; text-align: centre; padding:20px
+} 
+.page-footer {
+    background-color: #2c3e50; color: white; text-align: centre; padding: 15px;
+}
+.nav-list {
+    list-style: none; display: flex; justify-content: centre; gap: 50px; padding: 0; margin: 0;
+}
+.navbar a {
+    text-decoration: none; color: white; font-weight: bold; background-color: #007bff; padding: 15px;
+}
+html {
+    scroll-behavior: smooth;
+}
+.footer {
+    background-color: #0056b3; color: white; text-align: center; padding: 20px margin-top 30px;
+}
+.nav-list {
+    border-radius: 10px;
+}

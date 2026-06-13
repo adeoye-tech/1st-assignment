@@ -9,4 +9,6 @@ HTML stands for HyperText Markup Language,it is a standard language used to crea
 Tag is a keyword enclosed in angle brackets.
 Element consists of opening tag,contents and closing tag.
 Attributes provide additional information about html element
-what is Html extension:the Html extension tells the browser that the file contains HTML code.the HTML file extention is .html     
+what is Html extension:the Html extension tells the browser that the file contains HTML code.the HTML file extension is .html    
+
+ 
