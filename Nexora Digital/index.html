@@ -1,23 +1,24 @@
 <!doctype html>
 <html lang="en">
 
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  </head>
-  <body class="bg-[#f5f9ff]">
-
-  <head>
+<head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
-    <title>Nexus Digital</title>
+  <title>Nexus Digital</title>
+</head>
+  <body class="bg-[#f5f9ff]">
+
+    
     <header>
-        <nav class="flex justify-between items-center px-8 py-6">
+        <nav class="flex flex-col md:flex-row justify-between items-center px-4 md:px-8 gap-6 py-6">
             <div class="flex items-center gap-2">
                 <img src="images/logo.png" alt="Nexus Digital Logo" class="h-10">
                 <h1>Nexus Digital</h1>
             </div>
 
-            <div class="flex gap-8">
+            <div class="flex flex-col md:flex-row gap-4 md:gap-8 items-center">
 
                 <a href="index.html"class="text-gray-700 font-medium hover:text-blue-700 transition">Home</a>
                 <a href="about.html"class="text-gray-700 font-medium hover:text-blue-700 transition">About</a>
@@ -26,23 +27,23 @@
             </div>
 
             <div>
-                <a href="#" class="bg-blue-700 text-white px-5 py-2 rounded-lg hover:bg-blue-800 transition">Get Started</a>
+                <a href="#" class="bg-blue-700 text-white px-5 py-2 rounded-lg hover:bg-blue-800 transition w-full md:w-auto">Get Started</a>
             </div>
         </nav>
     </header>
 
 
     <section>
-        <div class="flex items-center justify-between gap-16 px-8 py-16">
+        <div class="max-w-7xl mx-auto flex flex-col-reverse md:flex-row px-4 items-center justify-between gap-10 md:px-8 py-10 md:py-16">
 
-        <div class="w-1/2">
-            <h1 class="text-5xl font-bold text-gray-900 leading-tight">Grow Your Business With Creative Digital Solutions</h1>
+        <div class="md:w-1/2 w-full text-center md:text-left ">
+            <h1 class="text-4xl md:text-6xl font-bold text-gray-900 leading-tight">Grow Your Business With Creative Digital Solutions</h1>
 
-    <p class="text-gray-600 text-lg mt-6">
+    <p class="text-gray-600 text-base md:text-lg mt-6">
         We help businesses build stunning websites,increase online visibility and grow faster.
     </p>
 
-    <div class="flex gap-4 mt-8">
+    <div class="flex flex-col sm:flex-row justify-center md:justify-start gap-4 mt-8">
 
     <a href="#" class="bg-blue-700 text-white px-6 py-3 rounded-lg hover:bg-blue-800 transition">Get Started</a>
 
@@ -51,9 +52,9 @@
 
         </div>
 
-        <div class="w-1/2 flex justify-end">
+        <div class="w-full md:w-1/2 flex justify-center">
 
-            <img src="images/website jpg.avif" alt="Digital Hero Image" class="w-full max-w-lg rounded-xl">
+            <img src="images/website jpg.avif" alt="Digital Hero Image" class="w-full max-w-sm md:max-w-lg object-contain h-auto rounded-xl">
         </div>
 
         </div>
@@ -69,10 +70,10 @@
 
     </div>
 
-    <div class="grid grid-cols-3 gap-8 mt-12">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3  gap-8 mt-12">
 
         <div class="bg-white p-6 rounded-xl shadow-lg">
-            <h3 class="text-2x1 font-bold text-gray-900">Web Development
+            <h3 class="text-2xI font-bold text-gray-900">Web Development
 
             </h3>
 
@@ -87,7 +88,7 @@
     
 
     <div class="bg-white p-6 rounded-xl shadow-lg">
-        <h3 class="text-2x1 font-bold text-gray-900">
+        <h3 class="text-2xI font-bold text-gray-900">
             UI/UX Design
         </h3>
 
@@ -100,7 +101,7 @@
     </div>
 
     <div class="bg-white p-6 rounded-xl shadow-lg">
-        <h3 class="text-2x1 font-bold text-gray-900">Digital Marketing</h3>
+        <h3 class="text-2xI font-bold text-gray-900">Digital Marketing</h3>
 
         <p class="text-gray-600 mt-4">
             We help brands reach more customers through online marketing.
@@ -126,7 +127,7 @@
 
     </div>
 
-    <div class="grid grid-cols-2 gap-8 mt-12">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12">
         <div class="bg-gray-50 p-6 rounded-xl shadow">
             <h3 class="text-xl font-semibold text-gray-900">Experienced Team</h3>
             <p class="text-gray-600 mt-3">
@@ -178,7 +179,7 @@
 <footer class="bg-gray-900 text-white py-16">
     <div class="grid grid-cols-4 gap-8">
         <div>
-       <h3 class="text-2x1 font-bold">Nexora Digital</h3>
+       <h3 class="text-2x1 font-bold">Nexus Digital</h3>
        <p class="text-gray-400 mt-4">We help businesses build modern websites, create strong brands and grow online. </p>     
         </div>
 
