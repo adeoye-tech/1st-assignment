@@ -59,6 +59,16 @@ nav a:hover {
   color: green;
 }
 
+button {
+background-color: #C75B12;
+color: white;
+padding: 12px 24px;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+
+}
+
 #hero img {
   width: 250px;
   border-radius: 50px;
